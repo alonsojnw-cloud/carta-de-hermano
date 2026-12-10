@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi hermano ❤️🎓</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 35px 16px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #fff1f5, #f2eaff);
+      color: #382b3d;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .carta {
+      width: min(720px, 100%);
+      padding: clamp(25px, 6vw, 55px);
+      background: #fffdfd;
+      border: 1px solid #f2dce7;
+      border-radius: 22px;
+      box-shadow: 0 15px 45px #57314a22;
+      line-height: 1.8;
+      animation: aparecer 1s ease both;
+    }
+
+    .corazon {
+      text-align: center;
+      font-size: 2.5rem;
+    }
+
+    h1 {
+      margin: 8px 0 26px;
+      color: #a34470;
+      text-align: center;
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+    }
+
+    p {
+      margin: 0 0 18px;
+      font-size: 1.08rem;
+    }
+
+    .firma {
+      margin-top: 30px;
+      color: #a34470;
+      text-align: right;
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+
+    .boton {
+      display: block;
+      margin: 30px auto 0;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 999px;
+      background: #a34470;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .boton:hover {
+      transform: scale(1.05);
+      background: #843458;
+    }
+
+    #mensaje {
+      display: none;
+      margin-top: 22px;
+      color: #a34470;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .carta {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="carta">
+    <div class="corazon">❤️🎓</div>
+
+    <h1>Para el mejor hermano</h1>
+
+    <p><strong>Para el mejor hermano, el mejor papá y mi orgullo más grande.</strong></p>
+
+    <p>
+      Hermano, no sé ni por dónde comenzar, porque siento que ninguna palabra
+      será suficiente para agradecerte todo lo que has hecho por mí.
+    </p>
+
+    <p>
+      Quiero que sepás que estoy demasiado orgullosa de vos. Aunque a veces nos
+      pasemos peleando, aunque a veces no te lo diga y aunque muchas veces no
+      encuentre la manera de demostrarte cuánto te quiero, sos una de las
+      personas más importantes de mi vida.
+    </p>
+
+    <p>
+      Quizás vos no te das cuenta, pero he visto cómo has sido papá y mamá para
+      mí; cómo has estado pendiente de mis cosas, cómo has buscado la manera de
+      ayudarme y cómo, aun teniendo tus propias responsabilidades, siempre
+      encontrás un espacio para mí.
+    </p>
+
+    <p>
+      También quiero agradecerle a la Zailing, porque me ha demostrado que el
+      amor de una mamá no solamente viene de quien te da la vida, sino también
+      de quien decide cuidarte, quererte y estar para vos.
+    </p>
+
+    <p>
+      Ustedes ya tienen su propia familia y su pequeño hijo, pero quiero que
+      sepan que yo también me siento parte de esa familia. Siempre voy a
+      agradecerles por hacerme sentir querida.
+    </p>
+
+    <p>
+      Hermano, ojalá algún día podás mirarte con mis ojos y entender lo
+      orgullosa que estoy de vos. Detrás de ese título hay una persona que ha
+      luchado muchísimo para conseguirlo.
+    </p>
+
+    <p>
+      Nunca olvidés que tenés una hermanita que te admira muchísimo, que presume
+      de vos y que, aunque a veces sea enojona y no sepa expresar lo que siente,
+      te ama con todo su corazón.
+    </p>
+
+    <p>
+      Le pido a Dios que te permita disfrutar cada logro que venga, que te abra
+      muchas puertas y que te devuelva multiplicado todo lo bueno que has hecho
+      por nosotros.
+    </p>
+
+    <p>
+      Felicidades, mi hermano, mi orgullo y uno de mis mayores regalos de la
+      vida. Siempre vas a tener una hermanita orgullosa de vos en cada paso que
+      des.
+    </p>
+
+    <p class="firma">Te amo muchísimo ❤️</p>
+
+    <button class="boton" onclick="mostrarMensaje()">
+      Abrí este mensajito 💌
+    </button>
+
+    <p id="mensaje">¡Estoy muy orgullosa de vos! 🎓❤️</p>
+  </main>
+
+  <script>
+    function mostrarMensaje() {
+      document.getElementById("mensaje").style.display = "block";
+    }
+  </script>
+</body>
+</html>
+cloudflare tunnel --url http://localhost:8080
